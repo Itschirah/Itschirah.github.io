@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinaza Deborah Emerengini | Data Analyst</title>
+<meta name="description" content="Data analyst in Port Harcourt, Nigeria. I make data clear enough to decide on, and simple enough to trust. Excel, SQL, Python, Power BI, Tableau, AI and automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8FB; --card:#ffffff; --ink:#1E2A4A; --muted:#5B6585;
+  --pink:#DB2777; --pink-soft:#FCE7F3; --blue:#2F54A0; --blue-soft:#E8EEFB; --line:#F3D9E7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,248,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:800;text-decoration:none;color:var(--pink);letter-spacing:-.01em}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a.l{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted)}
+nav a.l:hover{color:var(--pink)}
+/* hero */
+.hero{padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.pill{display:inline-block;background:var(--pink);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.12em;padding:7px 16px;border-radius:999px}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;margin:20px 0 14px;color:var(--ink)}
+.name{font-size:1.15rem;font-weight:700;color:var(--blue);margin-top:6px}
+.value{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:600;line-height:1.35;color:var(--ink);margin:14px 0 18px;max-width:30ch}
+.value em{font-style:normal;color:var(--pink)}
+.skills-line{font-weight:700;color:var(--blue);font-size:1rem;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;font-size:.98rem;border:2px solid var(--pink);transition:.15s}
+.btn.p{background:var(--pink);color:#fff}
+.btn.p:hover{background:#be1d68;border-color:#be1d68}
+.btn.s{background:transparent;color:var(--pink)}
+.btn.s:hover{background:var(--pink-soft)}
+.photo{position:relative;justify-self:center;width:min(100%,360px)}
+.photo::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border-radius:28px;background:var(--pink-soft);border:2px solid var(--pink)}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px;box-shadow:0 18px 40px rgba(47,84,160,.18)}
+/* sections */
+section{padding:72px 0}
+.eyebrow{color:var(--pink);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.02em;font-weight:800;margin:8px 0 18px;line-height:1.15}
+.about{background:#fff;border-block:1px solid var(--line)}
+.about p{max-width:68ch;font-size:1.08rem;color:var(--muted);margin-bottom:14px}
+.about p strong{color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.stat{background:var(--blue-soft);border-radius:14px;padding:14px 20px}
+.stat b{display:block;font-size:1.05rem;color:var(--blue)}
+.stat span{font-size:.9rem;color:var(--muted)}
+/* projects */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(219,39,119,.06)}
+.shot{background:var(--pink-soft);height:250px;display:flex;align-items:center;justify-content:center;padding:14px}
+.shot img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px}
+.body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.body h3{font-size:1.3rem;font-weight:800;letter-spacing:-.01em}
+.body p{color:var(--muted);margin:8px 0 14px}
+.found{list-style:none;margin:0 0 16px}
+.found li{padding:6px 0 6px 26px;position:relative;font-size:.95rem}
+.found li::before{content:"";position:absolute;left:0;top:13px;width:12px;height:12px;border-radius:50%;background:var(--pink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tag{background:var(--blue-soft);color:var(--blue);font-weight:600;font-size:.82rem;padding:5px 12px;border-radius:999px}
+.body .btn{margin-top:auto;align-self:flex-start}
+/* skills */
+.skills{background:#fff;border-block:1px solid var(--line)}
+.skgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.sk{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg)}
+.sk h3{font-size:1rem;color:var(--pink);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);font-weight:600;font-size:.9rem;padding:6px 13px;border-radius:999px;color:var(--blue)}
+/* contact */
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:52ch;margin:0 auto 26px;font-size:1.08rem}
+.contact .btns{justify-content:center}
+footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+footer b{color:var(--pink)}
+@media (max-width:820px){
+  nav ul{gap:16px}
+  nav a.l{font-size:.85rem}
+  .hero{padding:36px 0 48px}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .photo{order:-1;width:min(78%,300px)}
+  .grid,.skgrid{grid-template-columns:1fr}
+  section{padding:52px 0}
+}
+@media (max-width:480px){ nav ul li:nth-child(n+4){display:none} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Chinaza E.</a>
+    <ul>
+      <li><a class="l" href="#about">About</a></li>
+      <li><a class="l" href="#projects">Projects</a></li>
+      <li><a class="l" href="#skills">Skills</a></li>
+      <li><a class="l" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill">DATA ANALYST</span>
+      <h1>Chinaza Deborah Emerengini</h1>
+      <p class="value">I make data <em>clear enough to decide on</em>, and <em>simple enough to trust</em>.</p>
+      <p class="skills-line">Excel • SQL • Python • Power BI • Tableau | AI &amp; Automation</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">See my work</a>
+        <a class="btn s" href="https://github.com/Itschirah" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn s" href="https://www.linkedin.com/in/chinaza-deborah-emerengini/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="images/chinaza.jpg" alt="Portrait of Chinaza Deborah Emerengini">
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <span class="eyebrow">About</span>
+    <h2>Data that people can act on</h2>
+    <p>I'm a data analyst based in <strong>Port Harcourt, Nigeria</strong>. I take raw, messy data and turn it into dashboards and findings that a business owner or a team can read at a glance and use to make a decision.</p>
+    <p>I work with <strong>Excel, SQL, Python, Power BI and Tableau</strong>, and I also build <strong>AI and automation workflows</strong> that take repetitive work off people's plates.</p>
+    <div class="stats">
+      <div class="stat"><b>Clean</b><span>data checked before any chart</span></div>
+      <div class="stat"><b>Clear</b><span>dashboards built to be read fast</span></div>
+      <div class="stat"><b>Practical</b><span>findings you can act on</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <span class="eyebrow">Projects</span>
+    <h2>Selected work</h2>
+    <div class="grid">
+
+      <article class="card">
+        <div class="shot"><img src="images/bike-sales-dashboard.png" alt="Bike sales Excel dashboard with slicers and charts"></div>
+        <div class="body">
+          <h3>Bike Sales Dashboard</h3>
+          <p>An Excel dashboard that shows who buys bikes, by demographics, region, commute distance and car ownership, so sales effort can go where it counts.</p>
+          <ul class="found">
+            <li>48.1% of customers bought a bike overall</li>
+            <li>Middle-aged customers buy most: 54.6%</li>
+            <li>Commute under 5 miles: 53.4% buy, vs 36.0% for 5+ miles</li>
+          </ul>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">PivotTables</span><span class="tag">Slicers</span><span class="tag">Dashboard</span></div>
+          <a class="btn p" href="https://github.com/Itschirah/bike-sales-excel-dashboard" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot"><img src="images/meetflow-ai.png" alt="MeetFlow AI automation overview"></div>
+        <div class="body">
+          <h3>MeetFlow AI</h3>
+          <p>An automation that turns a meeting transcript into a summary, key decisions and action items, then emails the follow-up to everyone who needs it.</p>
+          <ul class="found">
+            <li>Submit once through a Google Form</li>
+            <li>AI writes the report and the email</li>
+            <li>Gmail sends it to every participant</li>
+          </ul>
+          <div class="tags"><span class="tag">Make.com</span><span class="tag">Google Forms</span><span class="tag">Google Sheets</span><span class="tag">Gmail</span><span class="tag">AI</span></div>
+          <a class="btn p" href="https://github.com/Itschirah/meetflow-ai-automation" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <span class="eyebrow">Skills</span>
+    <h2>What I work with</h2>
+    <div class="skgrid">
+      <div class="sk"><h3>Analysis</h3><div class="chips"><span class="chip">Excel</span><span class="chip">PivotTables</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Data cleaning</span></div></div>
+      <div class="sk"><h3>Dashboards</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel dashboards</span><span class="chip">Data storytelling</span></div></div>
+      <div class="sk"><h3>AI &amp; Automation</h3><div class="chips"><span class="chip">Make.com</span><span class="chip">Google Workspace</span><span class="chip">AI workflows</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2>Let's work together</h2>
+    <p>Have data that needs to make sense, or a process that should run on its own? Send me a message.</p>
+    <div class="btns">
+      <a class="btn p" href="mailto:chinazaemerengini@gmail.com">Email me</a>
+      <a class="btn s" href="https://www.linkedin.com/in/chinaza-deborah-emerengini/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn s" href="https://x.com/ItsChirah" target="_blank" rel="noopener">X</a>
+      <a class="btn s" href="https://github.com/Itschirah" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><b>Clear enough to decide on. Simple enough to trust.</b><br>&copy; 2026 Chinaza Deborah Emerengini</div>
+</footer>
+
+</body>
+</html>
