@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bike Sales Dashboard in Excel | Case study by Chinaza Emerengini</title>
+<meta name="description" content="Case study: which customers are most likely to buy a bike? An Excel analysis with PivotTables, charts and slicers, and a recommendation on who to target first.">
+<link rel="canonical" href="https://itschirah.github.io/bike-sales.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bike Sales Dashboard in Excel | Case study">
+<meta property="og:description" content="Who buys bikes? An Excel analysis with PivotTables, charts and slicers, and a recommendation on who to target first.">
+<meta property="og:url" content="https://itschirah.github.io/bike-sales.html">
+<meta property="og:image" content="https://itschirah.github.io/images/bike-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DB2777">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23DB2777'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3ECE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cs">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Chinaza E.</a>
+    <ul>
+      <li><a class="l" href="index.html#projects">Projects</a></li>
+      <li class="hide-s"><a class="l" href="index.html#experience">Experience</a></li>
+      <li><a class="l cta" href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<div class="wrap narrow">
+  <div class="crumb"><a href="index.html#projects">&larr; All projects</a></div>
+  <header class="cs-hero">
+    <span class="pill">CASE STUDY</span>
+    <h1>Bike Sales Dashboard</h1>
+    <p class="sub">Which customers are most likely to buy a bike, and what do they have in common?</p>
+    <div class="facts">
+      <div class="fact"><small>Role</small><b>Analysis and dashboard</b></div>
+      <div class="fact"><small>Tools</small><b>Excel, PivotTables, Slicers</b></div>
+      <div class="fact"><small>Data</small><b>Public customer dataset</b></div>
+      <div class="fact"><small>Output</small><b>Interactive dashboard</b></div>
+    </div>
+    <div class="btns">
+      <a class="btn p" href="https://github.com/Itschirah/bike-sales-excel-dashboard" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="btn s" href="https://github.com/Itschirah/bike-sales-excel-dashboard/blob/main/data/bike-sales-dashboard.xlsx" target="_blank" rel="noopener">Open the workbook</a>
+    </div>
+  </header>
+
+  <figure>
+    <img src="images/bike-dashboard.png" alt="The finished bike sales dashboard with charts and slicers" width="1400">
+    <figcaption>The finished dashboard. Slicers for marital status, region and education filter every chart at once.</figcaption>
+  </figure>
+
+  <section>
+    <h2>The question</h2>
+    <p>A bike seller wants to spend marketing effort where it is most likely to work. So the question is: <strong>which customers are most likely to buy a bike, and what do they have in common?</strong></p>
+    <div class="call"><b class="k">Answer in one line</b><p>Customers who are single, aged 31 to 54, living in the Pacific region and owning 0 to 1 cars were the most likely to buy.</p></div>
+  </section>
+
+  <section>
+    <h2>The data</h2>
+    <p>A customer dataset with each customer's marital status, gender, income, children, education, occupation, home ownership, cars owned, commute distance, region, age, and whether they bought a bike.</p>
+    <p><strong>Source:</strong> Alex the Analyst's Excel tutorial on GitHub, a publicly available dataset. I followed the tutorial's steps for cleaning the data and building the dashboard. The findings, takeaways and write-up are my own work.</p>
+  </section>
+
+  <section>
+    <h2>How I worked</h2>
+    <ol class="plain">
+      <li><strong>Cleaned the data.</strong> Removed 26 duplicate rows and checked for missing values (none found).</li>
+      <li><strong>Created an Age Bracket column</strong> with a nested IF formula: Adolescent (under 31), Middle Age (31 to 54), Old (over 54).</li>
+      <li><strong>Built PivotTables</strong> for average income by gender, purchases by age bracket, and purchases by commute distance.</li>
+      <li><strong>Turned them into charts</strong> and arranged them on one dashboard.</li>
+      <li><strong>Added slicers</strong> for marital status, region and education, so the whole dashboard filters with one click.</li>
+    </ol>
+    <div class="twoimg">
+      <figure><img src="images/bike-age-bracket-formula.jpg" alt="The nested IF formula that creates the Age Bracket column" loading="lazy"><figcaption>The Age Bracket formula.</figcaption></figure>
+      <figure><img src="images/bike-pivot-tables.png" alt="PivotTables used for the dashboard charts" loading="lazy"><figcaption>The PivotTables behind the charts.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Filters in action</h2>
+    <p>Selecting <strong>Single</strong>, <strong>Pacific</strong> and <strong>Bachelors</strong> updates every chart at once.</p>
+    <figure><img src="images/bike-slicer-filtered.png" alt="Dashboard filtered by Single, Pacific and Bachelors" loading="lazy"></figure>
+  </section>
+
+  <section>
+    <h2>What I found</h2>
+    <p>About 48% of customers bought a bike overall. I compared each group against that average.</p>
+    <table class="tbl">
+      <thead><tr><th>Filter</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Marital status</td><td>Single: 54.1% bought, against 42.9% of married customers</td></tr>
+        <tr><td>Region</td><td>Pacific highest at 58.9%. North America lowest at 43.3%, despite having the most customers</td></tr>
+        <tr><td>Age</td><td>Middle Age (31 to 54): 54.6%, and 70% of all customers. Adolescent: 35.5%. Old: 31.2%</td></tr>
+        <tr><td>Education</td><td>Degree holders: 54.8%, against 41.9% for everyone else</td></tr>
+        <tr><td>Commute</td><td>Under 5 miles: 53.4%, against 36.0% for 5+ miles</td></tr>
+        <tr><td>Cars owned</td><td>0 to 1 cars: 58.9%, against 36.6% for 2+ cars</td></tr>
+        <tr><td>Gender</td><td>Almost no difference: female 48.9%, male 47.4%</td></tr>
+        <tr><td>Income</td><td>Buyers earn slightly more than non-buyers in both genders</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Recommendation</h2>
+    <div class="call pink"><b class="k">What I would do</b><p>Test campaigns first on single customers aged 31 to 54 who own 0 to 1 cars. They are the group most likely to buy. Gender shows almost no difference, so it should not be used to split campaigns.</p></div>
+  </section>
+
+  <section>
+    <h2>Limitations</h2>
+    <p>These are patterns in this dataset, not proof of cause. Some groups are small, so their percentages are less reliable.</p>
+  </section>
+
+  <section>
+    <h2>What I would do next</h2>
+    <ul class="plain">
+      <li>Test whether the differences between groups are statistically significant.</li>
+      <li>Add income and occupation to the analysis.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="cs-nav">
+      <a class="btn s" href="index.html#projects">&larr; All projects</a>
+      <a class="btn p" href="meetflow.html">Next: MeetFlow AI &rarr;</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><b>Clear enough to decide on. Simple enough to trust.</b><br>&copy; 2026 Chinaza Deborah Emerengini | <a href="mailto:chinazaemerengini@gmail.com">chinazaemerengini@gmail.com</a></div>
+</footer>
+</body>
+</html>

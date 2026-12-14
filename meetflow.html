@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeetFlow AI Meeting Follow-up Automation | Case study by Chinaza Emerengini</title>
+<meta name="description" content="Case study: an AI automation built in Make.com that turns a meeting transcript into a summary, decisions and action items, and emails the follow-up in about 50 seconds.">
+<link rel="canonical" href="https://itschirah.github.io/meetflow.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MeetFlow AI: meeting follow-up automation | Case study">
+<meta property="og:description" content="A transcript goes in through a Google Form. A summary, decisions and action items go out by email in about 50 seconds.">
+<meta property="og:url" content="https://itschirah.github.io/meetflow.html">
+<meta property="og:image" content="https://itschirah.github.io/images/meetflow-explainer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DB2777">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23DB2777'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3ECE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cs">
+<a class="skip" href="#main">Skip to content</a>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">Chinaza E.</a>
+    <ul>
+      <li><a class="l" href="index.html#projects">Projects</a></li>
+      <li class="hide-s"><a class="l" href="index.html#experience">Experience</a></li>
+      <li><a class="l cta" href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+<div class="wrap narrow">
+  <div class="crumb"><a href="index.html#projects">&larr; All projects</a></div>
+  <header class="cs-hero">
+    <span class="pill">CASE STUDY</span>
+    <h1>MeetFlow AI</h1>
+    <p class="sub">From meetings to meaningful action: an AI automation that writes and sends the meeting follow-up for you.</p>
+    <div class="facts">
+      <div class="fact"><small>Role</small><b>Design and build</b></div>
+      <div class="fact"><small>Tools</small><b>Make.com, Google Forms and Sheets, Gmail, AI</b></div>
+      <div class="fact"><small>Input</small><b>Meeting details and transcript</b></div>
+      <div class="fact"><small>Output</small><b>Report and follow-up email</b></div>
+    </div>
+    <div class="btns">
+      <a class="btn p" href="https://github.com/Itschirah/meetflow-ai-automation" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="btn s" href="https://eu1.make.com/public/shared-scenario/LBlIxkPS2Q6/meet-flow-ai" target="_blank" rel="noopener">View the Make.com scenario</a>
+    </div>
+  </header>
+
+  <figure>
+    <img src="images/meetflow-explainer.jpg" alt="MeetFlow AI overview: meeting transcript to summary, decisions and action items" width="1400">
+  </figure>
+
+  <section>
+    <h2>The problem</h2>
+    <p>Many meetings end without documented decisions, clear owners for tasks, or timely follow-up. That leads to missed tasks, weak accountability and communication gaps. Writing the follow-up by hand takes time, so it often does not get done.</p>
+  </section>
+
+  <section>
+    <h2>The solution</h2>
+    <p>MeetFlow AI combines AI with workflow automation. Someone submits the meeting details and transcript through a Google Form. The system analyses the transcript, produces a summary, key decisions and action items, saves the report, and emails it to everyone who needs it.</p>
+    <h2 style="margin-top:30px">The result</h2>
+    <div class="cmp">
+      <div><b>~15 min</b><span>to write the follow-up by hand</span></div>
+      <div class="win"><b>~50 sec</b><span>with MeetFlow, form to inbox</span></div>
+    </div>
+    <p style="font-size:.9rem">Timed on one sample meeting, once by hand and once with the automation running.</p>
+  </section>
+
+  <section>
+    <h2>Tools</h2>
+    <table class="tbl">
+      <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Google Forms</td><td>Collects the meeting details and the transcript</td></tr>
+        <tr><td>Google Sheets</td><td>Stores submissions and the generated reports</td></tr>
+        <tr><td>Make.com</td><td>Connects the services and runs the workflow</td></tr>
+        <tr><td>Make AI Toolkit</td><td>Analyses the transcript and writes the report and the email</td></tr>
+        <tr><td>Text Parser</td><td>Extracts each email address from the recipient field</td></tr>
+        <tr><td>Gmail</td><td>Sends the follow-up emails</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <figure><img src="images/meetflow-scenario.png" alt="The Make.com scenario with six connected modules" loading="lazy"></figure>
+    <ol class="plain">
+      <li><strong>Google Sheets, Watch New Rows:</strong> detects a new form submission and starts the automation.</li>
+      <li><strong>Make AI Toolkit, Meeting Analysis:</strong> generates a summary, key decisions, action items with owners and deadlines where given, and a follow-up email draft.</li>
+      <li><strong>Google Sheets, Add a Row:</strong> saves the report with the meeting information.</li>
+      <li><strong>Make AI Toolkit, Email Formatting:</strong> turns the email draft into HTML.</li>
+      <li><strong>Text Parser, Email Extraction:</strong> pulls each recipient address out of the recipient field, so several people can be emailed.</li>
+      <li><strong>Gmail, Send an Email:</strong> sends the formatted follow-up to every recipient.</li>
+    </ol>
+    <p>The scenario is set to check for new submissions every 15 minutes. I switched the schedule off after testing to save my Make.com credits, and it can be switched back on at any time.</p>
+  </section>
+
+  <section>
+    <h2>Input and output</h2>
+    <p><strong>Input:</strong> the Google Form where the meeting details and transcript are submitted.</p>
+    <figure class="small"><img src="images/meetflow-google-form.png" alt="The Google Form used to submit a meeting" loading="lazy"></figure>
+    <p><strong>Output:</strong> the AI-generated report saved to Google Sheets.</p>
+    <figure><img src="images/meetflow-generated-report.png" alt="The generated meeting report in Google Sheets" loading="lazy"></figure>
+    <p><strong>Output:</strong> the follow-up email that reaches every participant.</p>
+    <div class="twoimg">
+      <figure><img src="images/meetflow-follow-up-email-1.png" alt="Follow-up email, part one: summary and key decisions" loading="lazy"></figure>
+      <figure><img src="images/meetflow-follow-up-email-2.png" alt="Follow-up email, part two: action items" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Testing</h2>
+    <p>I tested it with a sample meeting and transcript submitted through the form. The test confirmed that:</p>
+    <ul class="plain">
+      <li>the submission appeared in Google Sheets and triggered the automation</li>
+      <li>the AI generated the meeting report and it was saved to the reports sheet</li>
+      <li>the email was formatted in HTML</li>
+      <li>three recipient addresses were extracted</li>
+      <li>Gmail delivered the follow-up to all three recipients</li>
+    </ul>
+    <figure><img src="images/meetflow-successful-run.png" alt="Make.com run history showing every module completed successfully" loading="lazy"></figure>
+    <div class="call"><b class="k">About the data</b><p>The meeting, names and transcript used in this test are sample data written for the test, not a real company's records.</p></div>
+  </section>
+
+  <section>
+    <h2>Limitations and next steps</h2>
+    <ul class="plain">
+      <li>Save the summary, decisions, action items and email into separate spreadsheet columns.</li>
+      <li>Add email address validation.</li>
+      <li>Prevent duplicate submissions.</li>
+      <li>Send an alert when a module fails.</li>
+      <li>Connect a calendar or task tool to track action items.</li>
+      <li>Improve the report format so it is easier to search.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="cs-nav">
+      <a class="btn s" href="bike-sales.html">&larr; Bike Sales Dashboard</a>
+      <a class="btn p" href="index.html#contact">Work with me &rarr;</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><b>Clear enough to decide on. Simple enough to trust.</b><br>&copy; 2026 Chinaza Deborah Emerengini | <a href="mailto:chinazaemerengini@gmail.com">chinazaemerengini@gmail.com</a></div>
+</footer>
+</body>
+</html>
