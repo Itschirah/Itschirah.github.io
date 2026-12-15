@@ -66,17 +66,20 @@
   <section>
     <h2>The data</h2>
     <p>A customer dataset with each customer's marital status, gender, income, children, education, occupation, home ownership, cars owned, commute distance, region, age, and whether they bought a bike.</p>
-    <p><strong>Source:</strong> Alex the Analyst's Excel tutorial on GitHub, a publicly available dataset. I followed the tutorial's steps for cleaning the data and building the dashboard. The findings, takeaways and write-up are my own work.</p>
+    <p><strong>Source:</strong> a publicly available dataset, shared on GitHub by Alex the Analyst. The cleaning, analysis, findings and write-up are my own work.</p>
   </section>
 
   <section>
     <h2>How I worked</h2>
     <ol class="plain">
-      <li><strong>Cleaned the data.</strong> Removed 26 duplicate rows and checked for missing values (none found).</li>
+      <li><strong>Cleaned the data.</strong> Removed 26 duplicate rows (1,026 down to 1,000) and checked for missing values (none found).</li>
+      <li><strong>Made the labels readable.</strong> The raw data used abbreviations, so I replaced them with full words: M and S became Married and Single, M and F became Male and Female, and 10+ Miles became More than 10 miles.</li>
       <li><strong>Created an Age Bracket column</strong> with a nested IF formula: Adolescent (under 31), Middle Age (31 to 54), Old (over 54).</li>
-      <li><strong>Built PivotTables</strong> for average income by gender, purchases by age bracket, and purchases by commute distance.</li>
-      <li><strong>Turned them into charts</strong> and arranged them on one dashboard.</li>
-      <li><strong>Added slicers</strong> for marital status, region and education, so the whole dashboard filters with one click.</li>
+      <li><strong>Built three PivotTables</strong>, each split by whether the customer bought a bike: average income by gender, purchases by commute distance, and purchases by age bracket.</li>
+      <li><strong>Turned them into charts</strong>: a bar chart for average income and line charts for commute distance and age bracket.</li>
+      <li><strong>Designed the dashboard</strong> with a title banner, dark theme and the charts laid out on one sheet.</li>
+      <li><strong>Added slicers</strong> for marital status, education and region, connected to all three PivotTables so one click filters the whole dashboard.</li>
+      <li><strong>Analysed the results.</strong> I used the slicers to compare each group with the 48% average and found which combination of customers is most likely to buy.</li>
     </ol>
     <div class="twoimg">
       <figure><img src="images/bike-age-bracket-formula.jpg" alt="The nested IF formula that creates the Age Bracket column" loading="lazy"><figcaption>The Age Bracket formula.</figcaption></figure>
